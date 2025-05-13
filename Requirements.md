@@ -1,5 +1,3 @@
-# Requirements
-
 ## Table of Contents
 
 - [Domain Model](Domain-Model)
