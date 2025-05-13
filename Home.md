@@ -17,6 +17,7 @@ Backend
 Full Stack
 - Jon Bergland
 
+
 Oppsettveiledning
 Begge repositoriene innheolder en read me fil for oppsett av prosjektet, les denne for å sette opp prosjektet. 
 
