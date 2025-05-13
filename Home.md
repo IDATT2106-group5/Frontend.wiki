@@ -5,7 +5,7 @@ Mål: Øke den generelle egenberedskapsnivået i Norge.
 
 # Roller
 ### Frontend / UX designere: 
-- Steven Ha J
+- Steven Ha
 - Josefine Arntsen 
 - Nathalie Graidy Andreassen
 - Tam Minh Le
