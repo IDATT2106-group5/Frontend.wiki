@@ -2,4 +2,12 @@
 Our architecture entails a front-end application, a RESTful back-end application, and a MySQL database. The front-end is built using Vue.js, and the back-end is built using Java, Spring Boot and Maven. Our database is hosted on Google Cloud.
 
 ### Front-end
-The front-end application is built using the javascrip framework Vue.js. 
+The front-end application is built using the javascrip framework Vue.js. We chose Vue because of its component based system and ease of use. Our project configuration also uses vite for a fast build process.
+
+### Back-end
+Our back-end application is programmed using Java. We use Maven, a build automation tool for java projects, to manage the project's dependencies. Lastly, we use Spring Boot to implement our RESTful API.
+
+### Database
+We use a MySQL database to store and manage our system's data. To streamline development and ensure reliability, our database is hosted on Google Cloud, which includes tools for managing the database, including backups and security features.
+
+### Deployment architecture
