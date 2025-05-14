@@ -68,3 +68,9 @@ The result from dividing the Sprints in different milestones accordingly, caused
 ### What Went Well
 - Thorough **planning** before development began  
 - The **wireframe** made it easier to implement code based on the design
+
+## Burndown chart
+<img width="652" alt="Screenshot 2025-05-14 at 11 21 54" src="https://github.com/user-attachments/assets/531a48b5-0210-4719-88cf-739748294f71" />
+
+
+
