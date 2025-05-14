@@ -10,4 +10,7 @@ Our back-end application is programmed using Java. We use Maven, a build automat
 ### Database
 We use a MySQL database to store and manage our system's data. To streamline development and ensure reliability, our database is hosted on Google Cloud, which includes tools for managing the database, including backups and security features.
 
-### Deployment architecture
+## Project structure
+### Back-end
+![image](https://github.com/user-attachments/assets/5a272109-eb3e-436a-ad90-ac9e378db6ba)
+
