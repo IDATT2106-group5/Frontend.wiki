@@ -16,3 +16,5 @@ We use a MySQL database to store and manage our system's data. To streamline dev
 ![image](https://github.com/user-attachments/assets/f1ff852e-8b90-4202-8220-d8b03f1c7d06)
 
 
+
+
