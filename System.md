@@ -13,4 +13,6 @@ We use a MySQL database to store and manage our system's data. To streamline dev
 ## Project structure
 ### Back-end
 ![image](https://github.com/user-attachments/assets/5a272109-eb3e-436a-ad90-ac9e378db6ba)
+![image](https://github.com/user-attachments/assets/f1ff852e-8b90-4202-8220-d8b03f1c7d06)
+
 
