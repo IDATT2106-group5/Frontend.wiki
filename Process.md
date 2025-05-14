@@ -73,4 +73,57 @@ The result from dividing the Sprints in different milestones accordingly, caused
 <img width="652" alt="Screenshot 2025-05-14 at 11 21 54" src="https://github.com/user-attachments/assets/531a48b5-0210-4719-88cf-739748294f71" />
 
 
+# Transition into Sprint 2
+### Development and Implementation
+
+The tools, planning routines, and collaboration from the first sprint worked well, therefore this time the work was noticeably faster and more efficient, thanks to the preparation we put in Sprint 1. 
+
+The team was already familiar with the workflow, communication tools, and branching, which resulted in a more efficient execution and better focus on feature development.
+
+### Planning After Sprint 1
+
+At the start of Sprint 2, the team carried out a new planning session to build on the progress from Sprint 1. This involved:
+
+- Creating a **new sprint backlog** for Sprint 2  
+- **Re prioritizing** backlog items based on updated goals and feedback  
+- Running a new round of **Sprint Planning Poker** to estimate effort for the new tasks
+
+### Sprint Goal
+To implement a **fully functional map**, including all **user story-related features** tied to it
+
+### Vision Document Alignment
+
+Throughout Sprint 2, the team maintained close alignment with the vision document through regular communication with the product owners. This included:
+
+- Sprint Planning  
+- Sprint Review  
+- 3 User Tests  
+- Continuous updates on prioritized user stories  
+
+#### Adjustments Based on Feedback
+- Increased focus on: Map, Inventory, Household, and Admin  
+- Reduced focus on: Emergency Preparedness Groups
+
+## Sprint Review
+
+### Feedback
+-  The **sprint goal was achieved**
+-  Product owners were **satisfied with the progress**
+-  The **most important features were delivered**
+-  Minor **UI adjustments** were suggested for improvement
+
+## Sprint Retrospective
+
+### What Could Be Improved
+- Spent too much time on the **wireframe phase**
+- Need better balance between **short term and long term** planning
+
+### What Went Well
+- Maintained an **efficient workflow** with good team communication
+- Improved **estimation and planning** compared to Sprint 1
+- Delivered a **complete and functional product** on time
+
+## Burndown chart
+<img width="665" alt="Screenshot 2025-05-14 at 11 21 56" src="https://github.com/user-attachments/assets/7335e41a-1b10-4b45-9038-46f82e65de52" />
+
 
