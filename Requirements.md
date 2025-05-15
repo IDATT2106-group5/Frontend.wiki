@@ -85,7 +85,76 @@
 <img width="533" alt="Screenshot 2025-05-15 at 13 30 37" src="https://github.com/user-attachments/assets/ce52ea32-043e-43a7-a503-aa444804a381" />
 
 
+### User Story 17
+<img width="534" alt="Screenshot 2025-05-15 at 13 13 24" src="https://github.com/user-attachments/assets/0f9ce6e2-7e90-4790-abcd-f0b3f9b9f38f" />
 
+
+<img width="531" alt="Screenshot 2025-05-15 at 13 59 29" src="https://github.com/user-attachments/assets/65745c05-c91a-4cd9-9477-53e20c122a69" />
+
+### User Story 18
+
+<img width="534" alt="Screenshot 2025-05-15 at 13 13 24" src="https://github.com/user-attachments/assets/0f9ce6e2-7e90-4790-abcd-f0b3f9b9f38f" />
+
+<img width="533" alt="Screenshot 2025-05-15 at 14 00 09" src="https://github.com/user-attachments/assets/c29c18c7-4eee-4db9-862b-74d4298653a7" />
+
+
+### User Story 19
+<img width="534" alt="Screenshot 2025-05-15 at 13 13 24" src="https://github.com/user-attachments/assets/0f9ce6e2-7e90-4790-abcd-f0b3f9b9f38f" />
+
+<img width="533" alt="Screenshot 2025-05-15 at 14 01 06" src="https://github.com/user-attachments/assets/faba2cbc-4913-40ec-8796-df3ddd7ed925" />
+
+
+### User Story 20
+<img width="534" alt="Screenshot 2025-05-15 at 13 13 24" src="https://github.com/user-attachments/assets/0f9ce6e2-7e90-4790-abcd-f0b3f9b9f38f" />
+<img width="533" alt="Screenshot 2025-05-15 at 14 02 47" src="https://github.com/user-attachments/assets/83973b31-5a89-4441-9fc8-7494ce65e1c3" />
+
+### User Story 21
+<img width="534" alt="Screenshot 2025-05-15 at 13 13 24" src="https://github.com/user-attachments/assets/0f9ce6e2-7e90-4790-abcd-f0b3f9b9f38f" />
+
+<img width="532" alt="Screenshot 2025-05-15 at 14 03 59" src="https://github.com/user-attachments/assets/3b9473b9-4d7f-4006-971e-4b0652b12cfa" />
+
+### User Story 22
+<img width="534" alt="Screenshot 2025-05-15 at 13 13 24" src="https://github.com/user-attachments/assets/0f9ce6e2-7e90-4790-abcd-f0b3f9b9f38f" />
+
+<img width="532" alt="Screenshot 2025-05-15 at 14 04 23" src="https://github.com/user-attachments/assets/03547a14-c9bd-463a-af68-4fd422a1cee6" />
+
+
+### User Story 23
+<img width="534" alt="Screenshot 2025-05-15 at 13 13 24" src="https://github.com/user-attachments/assets/0f9ce6e2-7e90-4790-abcd-f0b3f9b9f38f" />
+
+<img width="533" alt="Screenshot 2025-05-15 at 14 06 47" src="https://github.com/user-attachments/assets/55fab2cc-04b3-4a6e-8c15-40e69f9d0b69" />
+
+### User Story 24
+<img width="534" alt="Screenshot 2025-05-15 at 13 13 24" src="https://github.com/user-attachments/assets/0f9ce6e2-7e90-4790-abcd-f0b3f9b9f38f" />
+
+<img width="532" alt="Screenshot 2025-05-15 at 14 07 11" src="https://github.com/user-attachments/assets/d55a4664-784b-4995-890b-1e86e75e98ad" />
+<img width="532" alt="Screenshot 2025-05-15 at 14 07 48" src="https://github.com/user-attachments/assets/dab42554-977a-4a84-b502-94fa3c6d8f0a" />
+
+
+
+
+
+### User Story 25
+<img width="534" alt="Screenshot 2025-05-15 at 13 13 24" src="https://github.com/user-attachments/assets/0f9ce6e2-7e90-4790-abcd-f0b3f9b9f38f" />
+
+
+<img width="538" alt="Screenshot 2025-05-15 at 14 09 59" src="https://github.com/user-attachments/assets/db61732e-7042-497e-9e04-a870261b906d" />
+
+### User Story 26
+<img width="534" alt="Screenshot 2025-05-15 at 13 13 24" src="https://github.com/user-attachments/assets/0f9ce6e2-7e90-4790-abcd-f0b3f9b9f38f" />
+
+<img width="533" alt="Screenshot 2025-05-15 at 14 10 31" src="https://github.com/user-attachments/assets/8f516c4a-90c5-48aa-a1a6-bc653962406e" />
+<img width="530" alt="Screenshot 2025-05-15 at 14 10 39" src="https://github.com/user-attachments/assets/6f2568d4-ce2b-4f24-9349-1668616fb2e7" />
+
+### User Story 27
+<img width="534" alt="Screenshot 2025-05-15 at 13 13 24" src="https://github.com/user-attachments/assets/0f9ce6e2-7e90-4790-abcd-f0b3f9b9f38f" />
+
+<img width="534" alt="Screenshot 2025-05-15 at 14 11 36" src="https://github.com/user-attachments/assets/2333261b-9a78-42ad-9638-59959199f38f" />
+
+
+### User Story 28
+<img width="534" alt="Screenshot 2025-05-15 at 13 13 24" src="https://github.com/user-attachments/assets/0f9ce6e2-7e90-4790-abcd-f0b3f9b9f38f" />
+<img width="532" alt="Screenshot 2025-05-15 at 14 12 04" src="https://github.com/user-attachments/assets/79e8a2b1-8512-4e5e-abb3-c5b7effa32a9" />
 
 
 
