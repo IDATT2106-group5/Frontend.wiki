@@ -174,6 +174,8 @@ On this page you can read the documentation.
 
 <pre>git clone https://github.com/IDATT2106-group5/Backend.git</pre>
 
+The user should know that without the right .env file, the application will not work as expected. Please ask the developer team for the .env file, and place it at the root of the back-end.
+
 2. Navigate to Backend:
 
 <pre>cd Backend</pre>
