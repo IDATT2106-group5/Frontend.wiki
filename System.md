@@ -161,6 +161,9 @@ To generate the documentation in the backend, first delete the target folder in 
 To open a page showing the documentation, run the following command:
 - target/reports/apidocs/index.html
 
+![image](https://github.com/user-attachments/assets/e2d9b328-75a1-4ff5-9d20-bc1f4575db8d)
+On this page you can read the documentation.
+
 
 
 
