@@ -1,4 +1,4 @@
-## Architecture
+``## Architecture
 ![image](https://github.com/user-attachments/assets/cb4bf08f-9676-42c7-a7d1-170483eba6bd)
 Our architecture entails a front-end application, a RESTful back-end application, and a MySQL database. The front-end is built using Vue.js, and the back-end is built using Java, Spring Boot and Maven. Our database is hosted on Google Cloud.
 
@@ -168,7 +168,7 @@ On this page you can read the documentation.
 ## Installation
 **Back-end**
 Clone the project with the following command in your chosen directory:
-- 'git clone https://github.com/IDATT2106-group5/Backend.git'
+- `git clone https://github.com/IDATT2106-group5/Backend.git`
 
 
 
