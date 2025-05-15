@@ -10,7 +10,7 @@ The front-end application is built using the javascript framework Vue.js. We cho
 
 **Back-end**
 
-Our back-end application is programmed using Java. We use Maven, a build automation tool for java projects, to manage the project's dependencies. Lastly, we use Spring Boot to implement our RESTful API.
+Our back-end application is built using Java. We use Maven, a build automation tool for java projects, to manage the project's dependencies, and we use Spring Boot to implement our RESTful API.
 
 
 **Database**
