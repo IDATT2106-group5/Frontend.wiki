@@ -188,7 +188,16 @@ The user should know that without the right .env file, the application will not 
 
 <pre>mvn spring-boot:run</pre>
 
-You can also run the back-end using Docker, read the README file in the root of the back-end for more information.
+You can also run the back-end using Docker. Read the README file in the root of the back-end for more information.
+
+
+### Front-end
+
+## CI/CD and testing
+### Back-end
+Before anything is merged into either the dev- or main-branch, our back-end pipeline ensures that the application can be built, all the tests pass, and that the dependencies pass the OWASP dependency check. We have comprehensive unit and integration tests for our back-end.
+
+### Front-end
 
 
 
