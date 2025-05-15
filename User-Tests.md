@@ -62,8 +62,6 @@ The final design of the Household Owner page stayed true to the original wirefra
 ![household](https://github.com/user-attachments/assets/2f7ffc3f-c35c-4679-b596-ff921de7fa4d)
 
 
-
-
 ## Admin Dashboard Page
 This is the prototype of the Admin Dashboard Page, designed for users with administrative privileges. It allows admins to view any active incidents, manage different crises by creating, updating, or resolving them, and edit newsletters to communicate important updates to users. 
 
@@ -105,16 +103,31 @@ Here you can see how detailed our wireframe was, which not only made it faster a
 - Suggestions:
   - Include info boxes for crisis markers.
 
-### 🔹 My Inventory
-
-**Task:** Go to "My Inventory"  
-**Question:** Do you understand the difference between editing, adding, and deleting items?
+### Task: Explore Inventory
 
 - The user is trying to understand the content and functionality of the inventory section.
 - Some buttons didn’t work in the Figma prototype, but she could navigate the parts that did.
 - **Editing:** Unclear what editing means. The user can check off items but isn’t sure about the intention. Unsure if checking the item means that it is used or consumed?
 - **Adding:** Clicking the **"+" icon** opens a popup box, which felt intuitive and clear for adding new items.
 - **Suggestion:** Clarify the purpose of checkboxes and the distinction between "editing" and "marking as used."
+
+### Task: Explore News and Crisis Situations (Admin Functionality)
+
+- The user expected a visual change when entering "edit" mode. As it is now, it's not obvious that editing is enabled. This is due to all three states (edit, add, delete) being part of the same Figma screen.  
+- Suggestion: Split editing, adding, and deleting into separate pages for better understanding and usability.
+- The user understood she could control and edit news flow.
+- Suggestion: The interface should have a clear "Edit" button that redirects to a separate page for editing.
+- Turning a news item into a crisis: the user understood this functionality. Once clicked, the item should become visually highlighted and appear on the homepage for regular users.
+
+### Task: Explore Map and Crisis Management
+
+- The user understood the purpose and could interact with info boxes easily for adding a new crisis. She found these pages to be well designed and intuitive.
+- The map markers were not very intuitive. It works, but requiring navigation back to the admin panel through the navbar felt tedious.
+
+### Admin Panel Design
+
+- The layout is clear and easy to understand.
+- Suggestion: Make it visually obvious that more information is available further down the page by scrolling.
 
 
 
