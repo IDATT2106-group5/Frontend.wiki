@@ -1,5 +1,5 @@
 ## Architecture
-![image](https://github.com/user-attachments/assets/0ba99faf-2de2-4017-b3be-2f5b1900d608)
+![image](https://github.com/user-attachments/assets/6ba8cdfb-c26d-4c4f-96db-2779f8e263d6)
 Our architecture entails a front-end application, a RESTful back-end application, and a MySQL database. The front-end is built using Vue.js, and the back-end is built using Java, Spring Boot and Maven. Our database is hosted on Google Cloud.
 
 ### Front-end
