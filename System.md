@@ -226,6 +226,17 @@ To run the tests, run the following command:
 
 
 ### Front-end
+For front-end we have used unit tests to test the stores and services, while using cypress test for views. We didnt feel like it was necessary to tests the components since they are used in the view and many of them are imported using ShadCN. 
+We have written tests for the following:
+- Stores
+- Services
+- Views
+
+We have not writtens tests for the following: 
+- Components
+
+The line coverage is 26,7% because we are not testing the views with unit tests and it checks config files as well as component files as well, which we are not testing. 
+![image](https://github.com/user-attachments/assets/306c77d9-281e-4a1e-b987-8078c8e8bb30)
 
 
 ## Security
