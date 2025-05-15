@@ -148,3 +148,47 @@ Here you can see how detailed our wireframe was, which not only made it faster a
   - Ownership transfer and household switching were understood.
 
 ## User Test 2
+
+
+### What is the first thing you notice on the homepage?
+- The homepage felt clean and modern. The user immediately noticed the map, and understood that the application was about handling crisis scenarios.
+- The content was easy to interpret and well structured.
+
+### Task: Explore News Section
+- The user was able to navigate through news articles without any issues.
+- The layout was clear, and each article was easy to distinguish.
+
+### Task: Explore Before – Under – After Pages
+- The user liked the navigation flow and found it easy to understand which stage they were in.
+- The visual indicators helped them know where they were in the process.
+- They found the content relevant and informative.
+
+### Task: Explore Map Section
+- The user interacted with the map without any confusion.
+- The filters were understandable and useful.
+- Map markers were explored, and information was accessed as expected.
+- Suggestion:
+  - Moving or interacting with markers could be made more visible or easier to understand.
+
+### Task: Explore Inventory
+- The user found the interface for adding items intuitive.
+- They understood how to check off items and interact with the inventory.
+- Navigation through available options worked well.
+- Suggestion:
+  - Adding items like food could be made more visible or accessible in the UI.
+
+### Task: Explore News and Crisis Situations (Admin Functionality)
+- The user understood how to edit and manage news articles.
+
+### Task: Explore Crisis Management
+- The user was able to add and view crisis events.
+- They explored the info boxes and understood their purpose.
+- All components worked as expected.
+
+### Admin Panel Design
+- The user described the admin panel as organized and easy to navigate.
+- They could switch between different admin features without confusion.
+
+### Household
+- The user understood the household management.
+- They were able to add and explore household related functionality.
