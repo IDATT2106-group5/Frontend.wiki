@@ -35,6 +35,9 @@ This directory contains the application's unit and integration tests.
 This file contains the external dependencies used by the back-end.
 
 ### Front-end
+![image](https://github.com/user-attachments/assets/4d21fe40-e2a2-4a81-bd2b-a1ac6d0f802c)
+![image](https://github.com/user-attachments/assets/efdd8486-2cce-4581-ad5f-db88825d692f)
+
 
 
 
