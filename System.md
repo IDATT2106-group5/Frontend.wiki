@@ -28,11 +28,13 @@ This directory contains the code for running the application. It is further divi
 * security
 * service
 
-### test
+#### test
 This directory contains the application's unit and integration tests. 
 
-### pom.xml
+#### pom.xml
 This file contains the external dependencies used by the back-end.
+
+### Front-end
 
 
 
