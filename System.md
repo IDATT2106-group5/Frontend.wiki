@@ -112,6 +112,12 @@ The user controller handles user related requests. This includes getting details
 The WebSocket controller handles web socket related requests. This includes one endpoint for updating the current user's position. 
 
 
+## Database model
+![image](https://github.com/user-attachments/assets/a803168a-3102-4818-8bed-0798da25ebad)
+The above image shows the ER-diagram for our database. It shows our eleven tables, and the relationships between them. Some of the tables are not connected to other tables, and are therefore not connected with lines.
+
+
+
 
 
 
