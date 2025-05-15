@@ -225,8 +225,17 @@ To run the tests, run the following command:
 <pre>mvn test</pre>
 
 
-
 ### Front-end
+
+
+## Security
+Our system uses JWT-based authentication to ensure that only logged in users can access protected parts of the application. We have protected our endpoints in the following ways:
+
+- Method level security for endpoints intended for admins, so that only logged in admin users can access them. 
+- For endpoints intended for the current user or the current user's household, we authenticate the user with the JWT, ensuring for example that users  can't access other user's information.
+
+All of our application secrets are kept in the .env file, ensuring that sensitive information is not pushed to GitHub. Furthermore, before anything is merged into dev or main, our pipeline runs an OWASP dependency check, ensuring our dependencies are not vulnerable.  
+
 
 
 
