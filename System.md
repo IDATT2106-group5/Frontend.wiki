@@ -172,18 +172,22 @@ On this page you can read the documentation.
 
 1. Clone Krisefikser:
 
+    
     git clone https://github.com/IDATT2106-group5/Backend.git
 
 2. Navigate to Backend:
 
+    
     cd Backend
 
 3. Install dependencies:
 
+    
     mvn clean install
 
 4. Run the application:
 
+    
     mvn spring-boot:run
 
 You can also run the back-end using Docker, read the README file in the root of the back-end for more information.
