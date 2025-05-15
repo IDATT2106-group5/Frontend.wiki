@@ -43,28 +43,35 @@ The final design of the Map page stayed true to the original wireframe with some
 
 
 ## Inventory Page
-This is the prototype detailed page for the inventory. The user may search for food, water, medicine or other items such as tools. The page allows the user to edit, and save what food, water they want to remove or add to the inventory. The page can also filters based on the user wants to see, for example if they click on the food icon they will only get food options shown. 
+This is the prototype detailed page for the inventory. The user may search for food, water, medicine or other items such as tools. The page allows the user to edit, and save what food, water they want to remove or add to the inventory. The page also filters based on the user wants to see, for example if they click on the food icon they will only get food options shown. 
 
 <img width="447" alt="Screenshot 2025-05-15 at 10 04 50" src="https://github.com/user-attachments/assets/e4723b90-a78c-42c7-9a46-19610f5338b8" />
 
-The final design of the Inventory page stayed true to the original wireframe with minimal change, which was a deliberate choice to maintain.
+The final design of the Inventory page stayed true to the original wireframe with minimal changes.
 
+![inventory](https://github.com/user-attachments/assets/ef0d8796-be37-44e9-b0a3-24e01238839c)
 
-## Household Page
-The page shown below is the Household Page. It is specifically designed to give household administrators full control over managing their household and its members.
+## Household Owner Page
+The prototype page shown below is the Household Owner Page. It is designed to give household owners full control over managing their household and its members.
 For example, the admin can transfer ownership to any other user, accept or decline membership requests, view pending invitations or send new invitations to add members.
 
 <img width="441" alt="Screenshot 2025-05-15 at 10 05 21" src="https://github.com/user-attachments/assets/52f671bb-b37a-448a-8185-184f0d1e5e20" />
 
+The final design of the Household Owner page stayed true to the original wireframe with minimal changes.
+
+![household](https://github.com/user-attachments/assets/2f7ffc3f-c35c-4679-b596-ff921de7fa4d)
+
+
+
 
 ## Admin Dashboard Page
+This is the prototype of the Admin Dashboard Page, designed for users with administrative privileges. It allows admins to view any active incidents, manage different crises by creating, updating, or resolving them, and edit newsletters to communicate important updates to users. 
+
 <img width="446" alt="Screenshot 2025-05-15 at 10 05 49" src="https://github.com/user-attachments/assets/2eafd55a-8082-4fbf-bad3-a961ec613cc7" />
 
+The final design of the Admin Dashboard page stayed true to the original wireframe with minimal changes.
 
-## 
-
-
-
+![dashboard](https://github.com/user-attachments/assets/146477e8-3f57-4d37-8de0-af921237b298)
 
 
 # User Tests
