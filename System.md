@@ -12,6 +12,8 @@ Our back-end application is programmed using Java. We use Maven, a build automat
 We use a MySQL database to store and manage our system's data. To streamline development and ensure reliability, our database is hosted on Google Cloud, which includes tools for managing the database, including backups and security features.
 
 ## Project structure
+In our front-end, we are using several libraries including pinia for state management, vue-router for routing for navigation between pages and axios for http requests to the back-end api's. In our back-end, we are using spring-boot-starter-web for REST controllers, spring-boot-starter-security for handling authentication, and spring-boot-starter-mail for sending emails from our krisefikser.team gmail. 
+
 ### Back-end
 ![image](https://github.com/user-attachments/assets/5a272109-eb3e-436a-ad90-ac9e378db6ba)
 ![image](https://github.com/user-attachments/assets/f1ff852e-8b90-4202-8220-d8b03f1c7d06)
