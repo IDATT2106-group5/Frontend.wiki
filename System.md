@@ -38,6 +38,9 @@ This file contains the external dependencies used by the back-end.
 ![image](https://github.com/user-attachments/assets/4d21fe40-e2a2-4a81-bd2b-a1ac6d0f802c)
 ![image](https://github.com/user-attachments/assets/efdd8486-2cce-4581-ad5f-db88825d692f)
 
+### github
+The directory containing the pipeline for our frontend
+
 ### cypress
 The directory containing the end-to-end cypress tests
 
