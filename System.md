@@ -39,10 +39,10 @@ This file contains the external dependencies used by the back-end.
 ![image](https://github.com/user-attachments/assets/efdd8486-2cce-4581-ad5f-db88825d692f)
 
 ### cypress
-The directory containing our end-to-end cypress tests
+The directory containing the end-to-end cypress tests
 
 ### src
-The directory containing the front-end application code. It is also divided for better organization:
+The directory containing the application code. It is also divided for better organization:
 
 * assets
 * components
@@ -55,7 +55,8 @@ The directory containing the front-end application code. It is also divided for 
 * App.vue
 * main.js
 
-### test
+### tests/unit
+The directory containing the unit tests
 
 
 
