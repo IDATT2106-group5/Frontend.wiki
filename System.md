@@ -71,6 +71,40 @@ The directory containing the unit tests
 This class diagram was created with Intellij. It shows all of our classes and its methods in the back-end. 
 ![image](https://github.com/user-attachments/assets/44bd27b5-151a-4817-9c18-825c91c5f39f)
 
+## Server-services (Server-tjenester)
+### AdminController
+The admin controller handles admin related requests. This includes endpoints for inviting new admins, setting up new admins, resetting passwords for admins, fetching all admins and deleting an admin.
+
+### AuthController
+The auth controller handles authentication related requests. This includes endpoints for registering a user, logging in, confirming a user's email, and resetting a user's password
+
+### HouseholdController
+The household controller handles household related requests. This includes endpoints for creating and managing the household, adding and removing registered and unregistered members, changing the owner of the household and getting the positions of household members so a member can see where their fellow members are on the map. 
+
+### IncidentController
+The incident controller handles incident related requests. This includes endpoints for creating, updating and deleting incidents, which are all protected and only available for admins. It also includes an endpoint for for getting all incidents so users can see incidents on the map. 
+
+### ScenarioController
+The scenario controller handles scenario related requests. This includes endpoints for creating and updating scenarios, which are protected and only available for admins. It also includes endpoints for getting all scenarios and getting a scenario by id, so users can read about the scenarios. 
+
+### ItemController
+The item controller handles item related requests. This includes endpoints for getting all items, getting items by id, getting items by type and getting paginated items. This is useful because we have almost 800 items the user can choose to add to their storage.
+
+### MapIconController
+The map icon controller handles MapIcon related requests. This includes endpoints for creating, updating and deleting map icons, which are protected and only available for admins. It also includes endpoints for getting map icons so users can see them on the map, and for finding the closest map icon by type, so a user can, for example, find their closest food station.
+
+### MembershipRequestController
+The membership request controller handles membership request related requests. This includes sending invitations and join requests, getting invitations and join requests, accepting, declining and canceling requests.
+
+### NewsController
+The news controller handles news related requests. This includes an endpoint for getting the news, which is available for all users, and endpoints for creating, editing and deleting news, which are protected and only available to admins. 
+
+### NotificationController
+The notification controller handles notification related requests. This includes endpoints for getting notifications and marking a notification as read.
+
+### StorageController
+The storage controller handles storage related requests. This includes endpoints for getting storageItems for a given household, optionally filtered by type,  
+
 
 
 
