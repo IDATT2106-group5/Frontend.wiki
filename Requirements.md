@@ -183,8 +183,6 @@ Represents visual markers on the map. Contains geographical coordinates, type, a
 <img width="532" alt="Screenshot 2025-05-15 at 14 12 04" src="https://github.com/user-attachments/assets/79e8a2b1-8512-4e5e-abb3-c5b7effa32a9" />
 
 
-## Sequence Diagram
-
 
 
 
