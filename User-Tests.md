@@ -192,3 +192,45 @@ Here you can see how detailed our wireframe was, which not only made it faster a
 ### Household
 - The user understood the household management.
 - They were able to add and explore household related functionality.
+
+## User Test 3
+
+
+### Task: Explore News Section
+- The user was able to open and read news articles without difficulty.
+- They understood the timeline and purpose of the updates.
+
+### Task: Explore Before – Under – After Pages
+- The user liked the concept of being guided through different stages.
+- They followed the steps without problems and found the step indicators helpful.
+- The titles and text made it clear what actions should be taken at each step.
+
+### Task: Explore Map Section
+- The user found the map visually appealing and easy to use.
+- They interacted with the filters and found them responsive.
+
+### Task: Explore Inventory
+- The user understood how to view their inventory and mark items as used.
+- Adding new items worked smoothly.
+
+### Task: Explore News and Crisis Situations (Admin Functionality)
+- The user was able to access the admin tools and edit news articles.
+- They understood how to publish, edit, and mark articles as crisis events.
+
+### Task: Explore Crisis Management
+- Info boxes appeared correctly and were understood.
+- Overall, the user found this feature well implemented and felt confident using it.
+
+### Admin Panel Design
+- The admin panel was described as structured and simple to understand.
+
+### Household
+- They could view members, and interact with the household settings.
+- Overall, the user found the household functionality useful and well integrated.
+
+### Alignment with Product Owner Expectations
+The product owners felt that the end result aligned well with what was expected and discussed during the planning meetings. The team was good at following the product owners’ priorities, and were very satisfied with the final product. In addition to being impressed by the team's work capacity throughout the process.
+
+### Conclusion
+After three rounds of user testing, the application has proven to be functional, intuitive, and aligned with stakeholder expectations. The team delivered a complete and usable solution within scope.
+
