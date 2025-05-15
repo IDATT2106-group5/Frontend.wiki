@@ -200,7 +200,7 @@ You can also run the back-end using Docker. Read the README file in the root of 
 For continuous integration, we are using GitHub Actions. Before anything is merged into either the dev- or main-branch, our back-end pipeline runs automatically to:
 - Build the application
 - Run the tests (part of the build)
-- Performs an OWASP dependency check to detect known unsecure third-party dependencies
+- Perform an OWASP dependency check to detect known unsecure dependencies
 
 This ensures that new code does not break the build, that the tests pass, and that dependencies remain secure. 
 
