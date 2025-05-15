@@ -65,6 +65,7 @@ The directory containing the application code. It is also divided for better org
 The directory containing the unit tests
 
 ## Class diagram
+This class diagram was created with Intellij. It shows all of our classes and its methods in the back-end. 
 ![image](https://github.com/user-attachments/assets/44bd27b5-151a-4817-9c18-825c91c5f39f)
 
 
