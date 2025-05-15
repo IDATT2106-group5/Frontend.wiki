@@ -168,7 +168,9 @@ On this page you can read the documentation.
 ## Installation
 **Back-end**
 Clone the project with the following command in your chosen directory:
-- git clone https://github.com/IDATT2106-group5/Backend.git
+- 'git clone https://github.com/IDATT2106-group5/Backend.git'
+
+
 
 
 
