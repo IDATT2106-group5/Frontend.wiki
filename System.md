@@ -64,6 +64,9 @@ The directory containing the application code. It is also divided for better org
 ### tests/unit
 The directory containing the unit tests
 
+## Class diagram
+
+
 
 
 
