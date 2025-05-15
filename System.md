@@ -38,6 +38,25 @@ This file contains the external dependencies used by the back-end.
 ![image](https://github.com/user-attachments/assets/4d21fe40-e2a2-4a81-bd2b-a1ac6d0f802c)
 ![image](https://github.com/user-attachments/assets/efdd8486-2cce-4581-ad5f-db88825d692f)
 
+### cypress
+The directory containing our end-to-end cypress tests
+
+### src
+The directory containing the front-end application code. It is also divided for better organization:
+
+* assets
+* components
+* lib
+* router
+* service
+* stores
+* types
+* views
+* App.vue
+* main.js
+
+### test
+
 
 
 
