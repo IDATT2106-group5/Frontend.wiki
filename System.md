@@ -195,7 +195,31 @@ You can also run the back-end using Docker. Read the README file in the root of 
 
 ## CI/CD and testing
 ### Back-end
-Before anything is merged into either the dev- or main-branch, our back-end pipeline ensures that the application can be built, all the tests pass, and that the dependencies pass the OWASP dependency check. We have comprehensive unit and integration tests for our back-end.
+**CI/CD**
+
+For continuous integration, we are using GitHub Actions. Before anything is merged into either the dev- or main-branch, our back-end pipeline runs automatically to:
+- Build the application
+- Run the tests (part of the build)
+- Performs an OWASP dependency check to detect known unsecure third-party dependencies
+This ensures that new code does not break the build, that the tests pass, and that dependencies remain secure. 
+
+**Tests**
+
+We have comprehensive unit and integration tests for our back-end. Our test coverage is the following:
+![image](https://github.com/user-attachments/assets/aa45eff4-2b8b-455c-9a4d-fddc5202f1fd)
+
+We have written tests for the following:
+- Controller classes
+- Config classes
+- Security classes
+- Service classes
+
+We have not written tests for the following:
+- DTO classes
+- Entity classes
+- Repositories
+
+
 
 ### Front-end
 
