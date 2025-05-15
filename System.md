@@ -193,6 +193,17 @@ You can also run the back-end using Docker. Read the README file in the root of 
 
 
 ### Front-end
+1. Clone Krisefikser front-end:
+<pre>git clone https://github.com/IDATT2106-group5/Frontend.git</pre>
+
+2. Navigate to Front-end:
+<pre>cd Frontend</pre>
+
+3. Install dependencies:
+<pre>npm install</pre>
+
+4. Run the application:
+<pre>npm run dev</pre>
 
 ## CI and testing
 ### Back-end
