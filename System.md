@@ -5,7 +5,7 @@ Our architecture entails a front-end application, a RESTful back-end application
 
 **Front-end**
 
-&nbsp;The front-end application is built using the javascrip framework Vue.js. We chose Vue because of its component based system and ease of use. Our &nbsp;project configuration also uses vite for a fast build process.
+The front-end application is built using the javascrip framework Vue.js. We chose Vue because of its component based system and ease of use. Our project configuration also uses vite for a fast build process.
 
 
 **Back-end**
