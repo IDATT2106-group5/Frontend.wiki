@@ -27,17 +27,38 @@ This is the 2FA Authentication page for whenever an admin logs in.
 
 The final design of the 2FA Authentication page stayed true to the original wireframe with minimal change, which was a deliberate choice to maintain.
 
-
+![image](https://github.com/user-attachments/assets/0a4656b2-d3c0-4c59-8748-b6e14d7df978)
 
 
 ## Map Page
 
-## Inventory Page
+This is the prototype Map page, users can see critical zones for any incident based on the color of the danger level. The icons also shows the user any close-by shelters, heart starters or hospitals.
 
-# Household Page
+<img width="447" alt="Screenshot 2025-05-15 at 10 27 50" src="https://github.com/user-attachments/assets/7740ce29-c33f-47cc-a2ea-78d78d132229" />
+
+The final design of the Map page stayed true to the original wireframe with some changes.
+
+![kart](https://github.com/user-attachments/assets/9e6fd4cd-e24e-49cf-8a30-52450337febd)
+
+
+
+## Inventory Page
+This is the prototype detailed page for the inventory. The user may search for food, water, medicine or other items such as tools. The page allows the user to edit, and save what food, water they want to remove or add to the inventory. The page can also filters based on the user wants to see, for example if they click on the food icon they will only get food options shown. 
+
+<img width="447" alt="Screenshot 2025-05-15 at 10 04 50" src="https://github.com/user-attachments/assets/e4723b90-a78c-42c7-9a46-19610f5338b8" />
+
+The final design of the Inventory page stayed true to the original wireframe with minimal change, which was a deliberate choice to maintain.
+
+
+## Household Page
+The page shown below is the Household Page. It is specifically designed to give household administrators full control over managing their household and its members.
+For example, the admin can transfer ownership to any other user, accept or decline membership requests, view pending invitations or send new invitations to add members.
+
+<img width="441" alt="Screenshot 2025-05-15 at 10 05 21" src="https://github.com/user-attachments/assets/52f671bb-b37a-448a-8185-184f0d1e5e20" />
 
 
 ## Admin Dashboard Page
+<img width="446" alt="Screenshot 2025-05-15 at 10 05 49" src="https://github.com/user-attachments/assets/2eafd55a-8082-4fbf-bad3-a961ec613cc7" />
 
 
 ## 
