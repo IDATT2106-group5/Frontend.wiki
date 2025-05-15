@@ -141,7 +141,10 @@ The WebSocket controller handles web socket related requests. This includes one 
 
 
 ## Database model
-![image](https://github.com/user-attachments/assets/a803168a-3102-4818-8bed-0798da25ebad)
+<img width="2066" alt="ER-Diagram_Sys2_1" src="https://github.com/user-attachments/assets/6e4e7c04-6cb7-4f0c-9b46-9c72428d4dbd" />
+
+
+
 The above image shows the ER-diagram for our database. It shows our eleven tables, and the relationships between them. Some of the tables are not connected to other tables, and are therefore not connected with lines.
 
 
