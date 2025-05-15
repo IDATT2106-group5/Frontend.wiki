@@ -83,7 +83,7 @@ The directory containing the unit tests
 
 ## Class diagram
 This class diagram was created with Intellij. It shows all of our classes and its methods in the back-end. 
-![image](https://github.com/user-attachments/assets/44bd27b5-151a-4817-9c18-825c91c5f39f)
+
 
 ## Server-services (Server-tjenester)
 **AdminController**
@@ -174,7 +174,7 @@ On this page you can read the documentation.
 
 <pre>git clone https://github.com/IDATT2106-group5/Backend.git</pre>
 
-The user should know that without the right .env file, the application will not work as expected. Please ask the developer team for the .env file, and place it at the root of the back-end.
+In order for the application to work, the .env file is needed. Please ask the developer team for the .env file, and place it at the root of the back-end.
 
 2. Navigate to Backend:
 
