@@ -4,7 +4,7 @@ The picture underneath is the wireframe prototype, and shows the design for how 
 
 <img width="444" alt="Screenshot 2025-05-15 at 09 24 13" src="https://github.com/user-attachments/assets/9168b10e-e93c-4cb2-b7c4-7291f92f5511" />
 
-The finished design of the Home Page:
+The final design of the home page stayed true to the original wireframe with minimal change, which was a deliberate choice to maintain. 
 <img width="1727" alt="Screenshot 2025-05-15 at 09 49 20" src="https://github.com/user-attachments/assets/bf230e1e-88b6-4a20-8f6b-8d9e4c3127e4" />
 <img width="1728" alt="Screenshot 2025-05-15 at 09 49 27" src="https://github.com/user-attachments/assets/472d99bc-22ab-4da4-9089-c8cdd6f99bec" />
 
@@ -17,9 +17,30 @@ This is the wireframe prototype of the login page for both admin and regular use
 
 <img width="441" alt="Screenshot 2025-05-15 at 09 36 28" src="https://github.com/user-attachments/assets/7ae825d0-459e-4d1e-8927-6a8c5242a04a" />
 
-The finished design of the login page:
+The final design of the login page stayed true to the original wireframe with minimal change, which was a deliberate choice to maintain.
 <img width="1726" alt="Screenshot 2025-05-15 at 09 45 58" src="https://github.com/user-attachments/assets/19ec85e6-42b4-412d-858b-0db6e2778bfe" />
 
+## 2FA Authentication Page
+This is the 2FA Authentication page for whenever an admin logs in.
+
+<img width="443" alt="Screenshot 2025-05-15 at 09 59 24" src="https://github.com/user-attachments/assets/573fe52d-9c38-4df2-baa7-d966aea54e40" />
+
+The final design of the 2FA Authentication page stayed true to the original wireframe with minimal change, which was a deliberate choice to maintain.
+
+
+
+
+## Map Page
+
+## Inventory Page
+
+# Household Page
+
+
+## Admin Dashboard Page
+
+
+## 
 
 
 
