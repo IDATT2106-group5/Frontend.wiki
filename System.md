@@ -220,6 +220,10 @@ We have not written tests for the following:
 - Entity classes
 - Repositories
 
+To run the tests, run the following command:
+
+<pre>mvn test</pre>
+
 
 
 ### Front-end
