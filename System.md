@@ -103,7 +103,15 @@ The news controller handles news related requests. This includes an endpoint for
 The notification controller handles notification related requests. This includes endpoints for getting notifications and marking a notification as read.
 
 ### StorageController
-The storage controller handles storage related requests. This includes endpoints for getting storageItems for a given household, optionally filtered by type,  
+The storage controller handles storage related requests. This includes endpoints for getting storageItems for a given household, optionally filtered by type, getting items that are expiring before a given date, adding, updating and removing storageItems from the user's household.
+
+### UserController
+The user controller handles user related requests. This includes getting details about the current user, getting details about the current user's household, a check to see if an a user with a given email exists in the system, and getting the storageItems for the current user's household.
+
+### WebSocketController
+The WebSocket controller handles web socket related requests. This includes one endpoint for updating the current user's position. 
+
+
 
 
 
