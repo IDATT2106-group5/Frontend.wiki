@@ -18,13 +18,13 @@ We use a MySQL database to store and manage our system's data. To streamline dev
 #### src
 This directory contains the code for running the application. It is further divided for better organization:
 * api
-* * controller
-* * dto
+  * controller
+  * dto
 * config
 * persistance
-* * entity
-* * enums
-* * repository
+  * entity
+  * enums
+  * repository
 * security
 * service
 
