@@ -172,7 +172,7 @@ On this page you can read the documentation.
 
 1. Clone Krisefikser:
 
-<pre>git clone https://github.com/IDATT2106-group5/Backend.git</pre>
+<pre>```git clone https://github.com/IDATT2106-group5/Backend.git```</pre>
 
 2. Navigate to Backend:
 
