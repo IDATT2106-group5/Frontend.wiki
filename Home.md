@@ -1,29 +1,35 @@
-# Prosjektnavn: Krisefikser
-Gruppenr: 5
+# Project Name: Krisefikser 
+### Group Number: 5
+ 
+![Krisefikser (1)](https://github.com/user-attachments/assets/f9672d58-e52a-4b74-b2f4-26b8275d71dc)
 
-Mål: Øke den generelle egenberedskapsnivået i Norge. 
 
-# Roller
-### Frontend / UX designere: 
-- Steven Ha
-- Josefine Arntsen 
-- Nathalie Graidy Andreassen
+## Goal  
+Increase the overall level of personal emergency preparedness in Norway.
+
+## Roles
+
+### Frontend / UX Designers  
+- Steven Ha  
+- Josefine Arntsen  
+- Nathalie Graidy Andreassen  
 - Tam Minh Le
 
-### Backend 
-- Sofia Håbrekke
-- Edvard Granheim Harbo
+### Backend  
+- Sofia Håbrekke  
+- Edvard Granheim Harbo  
 - Markus Nikolai Hagen
 
-### Full Stack
+### Full Stack  
 - Jon Bergland
 
-# Systemarkitektur 
-- Frontend: Vue 3 med Pinia og Tailwind CSS
-- Backend: Java med Spring Boot
+## System Architecture
 
-Oppsettveiledning
-- 
-- Begge repositoriene innheolder en read me fil for oppsett av prosjektet, les disse for å sette opp prosjektet. 
+- **Frontend:** Vue 3 with Pinia and Tailwind CSS  
+- **Backend:** Java with Spring Boot
 
+## Setup Guide
+
+Each repository includes a `README.md` file with instructions for setting up the project.  
+Please read the respective README files to get started.
 
