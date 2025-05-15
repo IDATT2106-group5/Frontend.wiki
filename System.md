@@ -109,7 +109,7 @@ The storage controller handles storage related requests. This includes endpoints
 The user controller handles user related requests. This includes getting details about the current user, getting details about the current user's household, a check to see if an a user with a given email exists in the system, and getting the storageItems for the current user's household.
 
 **WebSocketController**
-The WebSocket controller handles web socket related requests. This includes one endpoint for updating the current user's position. 
+The WebSocket controller handles web socket related requests. This includes one endpoint for updating the current user's position, and alerting their household members to the update. For notifications, the application creates notifications for relevant actions, defined in other controllers, and notifies client channels with a Simp messaging template, but there is no endpoint for this in the WebSocketController. The client channels' prefixes are defined in the programs WebsocketConfig file.  
 
 
 ## Database model
