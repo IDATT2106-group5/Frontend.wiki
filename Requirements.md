@@ -1,6 +1,43 @@
 # Requirements
 
 ## Domain Model
+The domain model outlines the key entities and relationships within the system.
+
+<img width="2066" alt="ER-Diagram_Sys2_Copy" src="https://github.com/user-attachments/assets/db9b4c48-2c4d-48b1-b133-a1331d1ad0c9" />
+
+## user
+Represents a registered user of the system. A user can belong to a household, send and receive membership requests, and receive notifications.
+
+## household
+A group that contains users and storage. It can also include unregistered household members.
+
+## storage
+Each household has one storage that contains multiple items.
+
+## item
+Represents physical items stored within a household's storage.
+
+## membership_request
+A request sent from one user to another to join a household.
+
+## notification
+Sent to users to inform them about relevant events or actions.
+
+## incident
+Linked to scenarios, incidents are actual events the system tracks or reacts to.
+
+## scenario
+Represents predefined scenarios that can have multiple related incidents.
+
+## unregistered_household_member
+Individuals linked to a household who don’t have an account.
+
+## news
+Contains news articles related to crisis preparedness. Stores title, content, and metadata like source and date.
+
+## map_icon
+Represents visual markers on the map. Contains geographical coordinates, type, and optional contact/info fields.
+
 
 ## User Stories Overview
 
