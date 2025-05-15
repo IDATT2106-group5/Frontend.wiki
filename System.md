@@ -156,10 +156,12 @@ The back-end of our application has been thoroughly documented with javadoc, whi
 **Generate documentation**
 
 To generate the documentation in the back-end, first delete the target folder in the root of the project. Then run the following command in the terminal:
-- mvn javadoc:javadoc
+
+    mvn javadoc:javadoc
 
 To open a page showing the documentation, run the following command:
-- target/reports/apidocs/index.html
+
+    target/reports/apidocs/index.html
 
 ![image](https://github.com/user-attachments/assets/e2d9b328-75a1-4ff5-9d20-bc1f4575db8d)
 On this page you can read the documentation.
