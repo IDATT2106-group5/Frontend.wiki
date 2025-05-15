@@ -109,14 +109,19 @@ Here you can see how detailed our wireframe was, which not only made it faster a
 - Some buttons didn’t work in the Figma prototype, but she could navigate the parts that did.
 - **Editing:** Unclear what editing means. The user can check off items but isn’t sure about the intention. Unsure if checking the item means that it is used or consumed?
 - **Adding:** Clicking the **"+" icon** opens a popup box, which felt intuitive and clear for adding new items.
-- **Suggestion:** Clarify the purpose of checkboxes and the distinction between "editing" and "marking as used."
+- Suggestion:
+  - Clarify the purpose of checkboxes and the distinction between "editing" and "marking as used."
 
 ### Task: Explore News and Crisis Situations (Admin Functionality)
 
 - The user expected a visual change when entering "edit" mode. As it is now, it's not obvious that editing is enabled. This is due to all three states (edit, add, delete) being part of the same Figma screen.  
-- Suggestion: Split editing, adding, and deleting into separate pages for better understanding and usability.
+- Suggestion:
+  - Split editing, adding, and deleting into separate pages for better understanding and 
+    usability.
 - The user understood she could control and edit news flow.
-- Suggestion: The interface should have a clear "Edit" button that redirects to a separate page for editing.
+- Suggestion:
+  - The interface should have a clear "Edit" button that redirects to a separate page for 
+    editing.
 - Turning a news item into a crisis: the user understood this functionality. Once clicked, the item should become visually highlighted and appear on the homepage for regular users.
 
 ### Task: Explore Map and Crisis Management
@@ -127,8 +132,19 @@ Here you can see how detailed our wireframe was, which not only made it faster a
 ### Admin Panel Design
 
 - The layout is clear and easy to understand.
-- Suggestion: Make it visually obvious that more information is available further down the page by scrolling.
+- Suggestion:
+  - Make it visually obvious that more information is available further down the page by scrolling.
 
-
+### Household
+- The address field looks like a search field.
+- Unclear why you can search for other households while in one.
+- Difference between "My Inventory" and "Household Inventory" is unclear.
+- Suggestions:
+  - Remove the word **"my"** from the navbar to avoid confusion.
+  - Split functionality more clearly (e.g., separate "leave", "edit", "delete" buttons from main content).
+  - Better visual structure and button consistency across pages.
+  - Household overview should focus on address, members, and shared inventory.
+  - "Search for household" should be on a separate page.
+  - Ownership transfer and household switching were understood.
 
 ## User Test 2
