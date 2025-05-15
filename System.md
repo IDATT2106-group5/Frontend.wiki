@@ -15,6 +15,9 @@ We use a MySQL database to store and manage our system's data. To streamline dev
 ![image](https://github.com/user-attachments/assets/5a272109-eb3e-436a-ad90-ac9e378db6ba)
 ![image](https://github.com/user-attachments/assets/f1ff852e-8b90-4202-8220-d8b03f1c7d06)
 
+### .github
+The directory containing the pipeline for the back-end
+
 #### src
 This directory contains the code for running the application. It is further divided for better organization:
 * api
@@ -38,7 +41,7 @@ This file contains the external dependencies used by the back-end.
 ![image](https://github.com/user-attachments/assets/4d21fe40-e2a2-4a81-bd2b-a1ac6d0f802c)
 ![image](https://github.com/user-attachments/assets/efdd8486-2cce-4581-ad5f-db88825d692f)
 
-### github
+### .github
 The directory containing the pipeline for our frontend
 
 ### cypress
