@@ -73,17 +73,49 @@ The final design of the Admin Dashboard page stayed true to the original wirefra
 
 ![dashboard](https://github.com/user-attachments/assets/146477e8-3f57-4d37-8de0-af921237b298)
 
-## Overview of the whole wireframe
+## Overview Wireframe
 Here you can see how detailed our wireframe was, which not only made it faster and more efficient to code due to having the design layed out. But it also made it easier to implement logic, as everyone already knew how the web application would look like.
 
 
 <img width="527" alt="Screenshot 2025-05-15 at 10 41 12" src="https://github.com/user-attachments/assets/7f77f2b7-d675-47b1-b017-aa257c37b010" />
 
 
-# User Tests
+## User Test Wireframe
 
-### User Test Wireframe
+## User Test 1
+### What is the first thing you notice on the homepage?
+- First impression: Clear crisis scenario with clearly visible map.
+- Suggestions:
+  - Reduce text amount or use a dropdown/accordion to hide parts.
+  - Temperature display looks outdated or retro like the 90s.
 
-### User Test 1
 
-### User Test 2
+### Task: Explore News Section
+- Navigation between news articles is intuitive.
+
+### Task: Explore Before – Under – After Pages
+- Content is clear and informative. The user really liked the Before-Under-After section and found it easy to navigate forward through the steps.
+- Suggestions:
+  - Add a **back button** on all information pages.
+  - Show progress with a step indicator.
+  - Navigation becomes easier once the user understands the visual step indicator.
+
+### Task: Explore Map Section
+- Filter box is clear and design looks good.
+- Suggestions:
+  - Include info boxes for crisis markers.
+
+### 🔹 My Inventory
+
+**Task:** Go to "My Inventory"  
+**Question:** Do you understand the difference between editing, adding, and deleting items?
+
+- The user is trying to understand the content and functionality of the inventory section.
+- Some buttons didn’t work in the Figma prototype, but she could navigate the parts that did.
+- **Editing:** Unclear what editing means. The user can check off items but isn’t sure about the intention. Unsure if checking the item means that it is used or consumed?
+- **Adding:** Clicking the **"+" icon** opens a popup box, which felt intuitive and clear for adding new items.
+- **Suggestion:** Clarify the purpose of checkboxes and the distinction between "editing" and "marking as used."
+
+
+
+## User Test 2
