@@ -221,7 +221,7 @@ This ensures that new code does not break the build, that the tests pass, and th
 
 **Tests**
 
-We have comprehensive unit and integration tests for our back-end. Our test coverage is the following:
+We have comprehensive unit tests for our back-end. Our test coverage is the following:
 ![image](https://github.com/user-attachments/assets/aa45eff4-2b8b-455c-9a4d-fddc5202f1fd)
 
 We have written tests for the following:
