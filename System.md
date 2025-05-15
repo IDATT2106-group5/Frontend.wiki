@@ -144,6 +144,27 @@ The WebSocket controller handles web socket related requests. This includes one 
 The above image shows the ER-diagram for our database. It shows our eleven tables, and the relationships between them. Some of the tables are not connected to other tables, and are therefore not connected with lines.
 
 
+## Source code
+Our code is stored in a Git repository hosted on GitHub. Here are the links:
+* Back-end: https://github.com/IDATT2106-group5/Backend
+* Front-end: https://github.com/IDATT2106-group5/Frontend
+
+**Documentation**
+
+The back-end of our application has been thoroughly documented with javadoc, which provides a comprehensive understanding of the code. For complex logic, we have included inline comments to give further explanation. The front-end of our application has been documented with JSdoc. 
+
+**Generate documentaion**
+
+To generate the documentation in the backend, first delete the target folder in the root of the project. Then run the following command in the terminal:
+- mvn javadoc:javadoc
+
+To open a page showing the documentation, run the following command:
+- target/reports/apidocs/index.html
+
+
+
+
+
 
 
 
