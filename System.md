@@ -153,9 +153,9 @@ Our code is stored in a Git repository hosted on GitHub. Here are the links:
 
 The back-end of our application has been thoroughly documented with javadoc, which provides a comprehensive understanding of the code. For complex logic, we have included inline comments to give further explanation. The front-end of our application has been documented with JSdoc. 
 
-**Generate documentaion**
+**Generate documentation**
 
-To generate the documentation in the backend, first delete the target folder in the root of the project. Then run the following command in the terminal:
+To generate the documentation in the back-end, first delete the target folder in the root of the project. Then run the following command in the terminal:
 - mvn javadoc:javadoc
 
 To open a page showing the documentation, run the following command:
@@ -163,6 +163,14 @@ To open a page showing the documentation, run the following command:
 
 ![image](https://github.com/user-attachments/assets/e2d9b328-75a1-4ff5-9d20-bc1f4575db8d)
 On this page you can read the documentation.
+
+
+## Installation
+**Back-end**
+Clone the project with the following command in your chosen directory:
+- git clone https://github.com/IDATT2106-group5/Backend.git
+
+
 
 
 
