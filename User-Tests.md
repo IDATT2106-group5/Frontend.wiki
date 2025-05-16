@@ -74,8 +74,8 @@ The final design of the Admin Dashboard page stayed true to the original wirefra
 ## Overview Wireframe
 Here you can see how detailed our wireframe was, which not only made it faster and more efficient to code due to having the design layed out. But it also made it easier to implement logic, as everyone already knew how the web application would look like.
 
+<img width="504" alt="Screenshot 2025-05-16 at 11 51 32" src="https://github.com/user-attachments/assets/5dafbb4e-7bf6-4a0a-b944-b3b70026ef51" />
 
-<img width="527" alt="Screenshot 2025-05-15 at 10 41 12" src="https://github.com/user-attachments/assets/7f77f2b7-d675-47b1-b017-aa257c37b010" />
 
 
 # User Test Wireframe
