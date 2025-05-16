@@ -253,6 +253,18 @@ We have not writtens tests for the following:
 The line coverage is 26,7% because we are not testing the views with unit tests and it checks config files as well as component files as well, which we are not testing. 
 ![image](https://github.com/user-attachments/assets/306c77d9-281e-4a1e-b987-8078c8e8bb30)
 
+To run unit tests with Vitest:
+
+<pre>npm run test:unit</pre>
+
+To run E2E tests in Cypress GUI mode:
+
+<pre>npm run test:e2e:dev</pre>
+
+To run E2E tests in Cypress headless mode:
+
+<pre>npm run test:e2e</pre>
+
 
 ## Security
 Our system uses JWT-based authentication to ensure that only logged in users can access protected parts of the application. We have protected our endpoints in the following ways:
